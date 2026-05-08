@@ -1,36 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎮 Dota Draft Counter
 
-## Getting Started
+Интерактивный веб-инструмент для анализа драфтов в Dota 2.
 
-First, run the development server:
+Проект позволяет:
+
+* собирать драфты обеих команд
+* подбирать контрпики
+* анализировать составы
+* тестировать различные стратегии
+* тренироваться в драфтинге
+
+---
+
+# ⚡ Возможности
+
+## 🧠 Анализ драфта
+
+Система анализирует:
+
+* баланс ролей
+* синергию героев
+* потенциальный темп игры
+* силу лейнинга
+* late-game потенциал
+* наличие контроля
+* фронтлейн
+* пуш потенциал
+* teamfight capability
+
+---
+
+## 🎯 Подбор контрпиков
+
+Можно:
+
+* вручную собирать драфт
+* использовать готовые драфты
+* тестировать различные комбинации героев
+* смотреть вероятность победы
+
+---
+
+## 🔍 Удобный выбор героев
+
+Поддерживается:
+
+* поиск героев
+* иконки героев
+* распределение по ролям
+* мобильная адаптация
+
+---
+
+# 🛠️ Технологии
+
+Проект написан на:
+
+* Next.js
+* React
+* TypeScript
+* TailwindCSS
+
+---
+
+# 🚀 Запуск проекта
+
+## Установка
+
+```bash
+npm install
+```
+
+---
+
+## Запуск development сервера
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+После запуска сайт будет доступен по адресу:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# 🌐 Deploy
 
-To learn more about Next.js, take a look at the following resources:
+Проект опубликован через:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* Vercel
+* GitHub
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+# 📌 Roadmap
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Планируется добавить:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* реальную мету через OpenDota API
+* live-анализ матчей
+* bans
+* более глубокий анализ синергий
+* AI-анализ драфтов
+* историю матчей
+* сохранение драфтов
+* авторизацию пользователей
+
+---
+
+# 📱 Mobile Support
+
+Проект поддерживает:
+
+* PC
+* планшеты
+* мобильные устройства
+
+---
+
+# 🎮 Статус проекта
+
+Проект находится в активной разработке.
+
+---
+
+# 👨‍💻 Автор
+
+Created by Snoky
